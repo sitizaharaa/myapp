@@ -5,6 +5,7 @@ WORKDIR /app
 
 # curl dipakai untuk health check
 RUN apt-get update \
+  && apt-get upgrade -y \
   && apt-get install -y --no-install-recommends curl \
   && rm -rf /var/lib/apt/lists/*
 
